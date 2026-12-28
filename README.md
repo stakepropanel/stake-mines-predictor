@@ -16,6 +16,17 @@ A Mines predictor that claims to reveal safe tiles is **fake**. Mine positions a
 
 Stake's originals games, including Mines, use a provably fair system. Before the round, the outcome is determined from a hashed server seed combined with your client seed and a nonce. After the round you can verify that the result matches the hash published beforehand, which proves the result was not changed after you clicked. It also means the outcome cannot be predicted in advance by an outside tool — the whole point of the system is that nobody can see the board before playing it.
 
+
+## Stake Mines Provably Fair — verify it yourself
+
+New honest guide (28 December 2026): [Stake Mines Provably Fair: How to Verify Every Round Step by Step](https://blog.stakebotx.com/2026/12/stake-mines-provably-fair-verify.html) — how the server seed, client seed and nonce work, and how to check a finished round after rotating your seed pair.
+
+Watch the YouTube Short: https://youtube.com/shorts/pQ6uxytV1hg
+
+[![GET NOW on Telegram](https://img.shields.io/badge/GET%20NOW%20on%20Telegram-CipherDesk%20Bot-brightgreen?style=for-the-badge)](https://t.me/CipherDesk_bot)
+
+Provably fair verification proves a past round was not changed after you clicked. It does not predict the next board. **No predictor can reveal hidden mines, and no result is guaranteed. 18+ only.**
+
 ## Red flags of a fake predictor
 
 - Promises of guaranteed profit, "100% safe tiles" or fixed daily income.
